@@ -4,7 +4,7 @@ Aplicación a extremos de temperatura.
 Spatio-temporal models for extremes in a Bayesian framework.
 Application to temperature extremes.
 The text is available at the zaguan repository of Universidad de Zaragoza
-https://zaguan.unizar.es/
+https://zaguan.unizar.es/record/166435
 
 Note: in order to clone the repo and use the files, you have to set the
 path_to_repo
